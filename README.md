@@ -2,7 +2,7 @@
 
 Entry-level Data Analyst focused on SQL (T-SQL & MySQL), Power BI, Tableau, and end-to-end analytical reporting.
 
-📄 **[Download Resume (PDF)](./Meenakshi-Singh-Resume.pdf)** *(update filename if yours is named differently)*
+📄 **[Download Resume (PDF)](./Meenakshi_Singh_Resume.pdf)** 
 
 ## Quick Links
 - **Portfolio:** [data-analytics-portfolio](https://github.com/Meenakshi0313/data-analytics-portfolio)
